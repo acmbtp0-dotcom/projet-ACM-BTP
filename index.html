@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACM BTP | Constructions Métalliques, Chaudronnerie & BTP à Abidjan</title>
+  <meta name="description" content="ACM BTP (Afrique Construction Métallique & BTP) à N'dotré, Abidjan. Conception, fabrication et montage de charpentes métalliques, hangars industriels, cuves chaudronnées et ouvrages de génie civil. Devis sous 24h-48h.">
+  <meta name="keywords" content="ACM BTP, charpente métallique Abidjan, chaudronnerie Côte d'Ivoire, hangars industriels, soudure certifiée N'dotré, BTP génie civil Abidjan">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="ACM BTP - Ingénierie Métallique & BTP à Abidjan">
+  <meta property="og:description" content="Chantiers réels, atelier de fabrication à N'dotré et savoir-faire certifié en charpente métallique, cuves et génie civil.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/logo.jpg">
+
+  <!-- Google Fonts: Montserrat (Titres industriels nets) & Inter (Lisibilité technique) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+</head>
+<body>
+
+  <!-- ================================================================= -->
+  <!-- 1. TOPBAR CONTACT TECHNIQUE                                       -->
+  <!-- ================================================================= -->
+  <div class="topbar" id="topbar">
+    <div class="container topbar-container">
+      <div class="topbar-info">
+        <a href="tel:+2250504692287" class="topbar-item" title="Téléphone direct ACM BTP">
+          <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span><strong>+225 05 04 69 22 87</strong></span>
+        </a>
+        <a href="mailto:acmbtp0@gmail.com" class="topbar-item" title="Courriel technique">
+          <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <span>acmbtp0@gmail.com</span>
+        </a>
+        <div class="topbar-item topbar-hours">
+          <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <span>Lun–Ven 08h–18h | Sam 08h–14h</span>
+        </div>
+      </div>
+      <div class="topbar-location">
+        <svg class="topbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        <span>N'dotré, Rue Douk Saga &bull; Abidjan, Côte d'Ivoire</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================= -->
+  <!-- 2. NAVBAR STRICTEMENT MONO-LIGNE & NON-ROGNÉE                     -->
+  <!-- ================================================================= -->
+  <header class="header" id="navbar">
+    <div class="navbar-container">
+      
+      <!-- Bloc Marque (Logo + Nom + Séparateur) -->
+      <a href="#hero" class="brand-block" aria-label="Accueil ACM BTP">
+        <img src="images/logo.jpg" alt="Logo ACM BTP" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-name">ACM BTP</span>
+          <span class="brand-desc">Afrique Construction Métallique</span>
+        </div>
+      </a>
+
+      <!-- Menu Principal (Intitulés courts & nets) -->
+      <nav class="nav-menu" id="navMenu" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active">Accueil</a></li>
+          <li class="nav-item"><a href="#chantiers" class="nav-link">Chantiers</a></li>
+          <li class="nav-item"><a href="#projets" class="nav-link">Projets</a></li>
+          <li class="nav-item"><a href="#expertises" class="nav-link">Expertises</a></li>
+          <li class="nav-item"><a href="#atelier" class="nav-link">Atelier</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-cta-mobile">
+          <a href="#contact" class="btn btn-primary btn-sm btn-full">Demander un devis (24h)</a>
+        </div>
+      </nav>
+
+      <!-- Action Principale Droite (Bouton Devis insécable + Burger Mobile) -->
+      <div class="navbar-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta-desktop">
+          <span>Demander un devis</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ================================================================= -->
+  <!-- 3. HERO SECTION : TYPOGRAPHIE ÉQUILIBRÉE SANS MOT ORPHELIN       -->
+  <!-- ================================================================= -->
+  <section class="hero-section" id="hero">
+    <div class="hero-backdrop">
+      <img src="images/chantier1-1.jpg" alt="Chantier de charpente métallique ACM BTP" class="hero-bg-img">
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <div class="hero-tag">
+          <span class="tag-status"></span>
+          <span>Atelier de Fabrication &bull; N'dotré, Abidjan</span>
+        </div>
+        <h1 class="hero-title">
+          Charpente Métallique, Chaudronnerie Industrielle &amp;&nbsp;Génie&nbsp;Civil
+        </h1>
+        <p class="hero-description">
+          Depuis N'dotré (Rue Douk Saga), <strong>ACM BTP</strong> conçoit, fabrique et érige vos hangars de stockage, ossatures métalliques lourdes, cuves industrielles et infrastructures de génie civil avec rigueur technique et respect des délais.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#chantiers" class="btn btn-primary btn-lg">
+            <span>Découvrir nos 5 Chantiers</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline-light btn-lg">
+            <span>Étude technique & Devis gratuit</span>
+          </a>
+        </div>
+
+        <!-- Métriques Techniques Concrètes -->
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-value">5</span>
+            <span class="metric-label">Grands chantiers documentés</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">60+</span>
+            <span class="metric-label">Photos réelles de réalisations</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">100%</span>
+            <span class="metric-label">Conformité sécurité & EPI</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">24h–48h</span>
+            <span class="metric-label">Délai moyen de chiffrage</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- 4. BANDE DÉFILANTE CONTINUE (TICKER DES RÉALISATIONS)             -->
+  <!-- ================================================================= -->
+  <section class="ticker-section" aria-label="Flux des réalisations continues">
+    <div class="ticker-wrap">
+      <div class="ticker-track" id="tickerTrack">
+        <!-- Rempli dynamiquement avec des photos distinctes par main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- 5. LE HUB DES 5 CHANTIERS RÉELS D'ACM BTP                         -->
+  <!-- ================================================================= -->
+  <section class="section chantiers-section" id="chantiers">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ouvrages Clés Réalisés</span>
+        <h2 class="section-title">Les 5 Chantiers de Référence</h2>
+        <p class="section-lead">
+          Découvrez nos réalisations documentées sur le terrain : de la préfabrication en atelier à N'dotré jusqu'à l'érection finale sur site industriel.
+        </p>
+      </div>
+
+      <!-- Grille des 5 Chantiers avec photos de couverture distinctes -->
+      <div class="chantiers-grid">
+        
+        <!-- Chantier 1 -->
+        <article class="chantier-card reveal" data-chantier="chantier1">
+          <div class="chantier-cover">
+            <img src="images/chantier1-1.jpg" alt="Chantier 1 : Montage et levage sur site" class="chantier-img">
+            <span class="chantier-photo-badge">12 Photos réelles</span>
+            <span class="chantier-code">CH-01</span>
+          </div>
+          <div class="chantier-body">
+            <span class="chantier-field">Montage & Levage de Structure</span>
+            <h3 class="chantier-heading">Chantier 1 : Travaux de Montage sur Site</h3>
+            <p class="chantier-text">
+              Érection de structures métalliques en hauteur, assemblage au sol des fermes treillis, boulonnage haute résistance HR 10.9 et calage géométrique sous contrôle continu des EPI.
+            </p>
+            <div class="chantier-thumbs-row" id="thumbsChantier1"></div>
+            <div class="chantier-action">
+              <button class="btn btn-outline-dark btn-sm filter-trigger-btn" data-filter="chantier1">
+                <span>Voir les 12 photos du Chantier 1</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chantier 2 -->
+        <article class="chantier-card reveal" data-chantier="chantier2" style="animation-delay: 0.1s;">
+          <div class="chantier-cover">
+            <img src="images/chantier2-1.jpg" alt="Chantier 2 : Hangars industriels et charpente lourde" class="chantier-img">
+            <span class="chantier-photo-badge">6 Photos réelles</span>
+            <span class="chantier-code">CH-02</span>
+          </div>
+          <div class="chantier-body">
+            <span class="chantier-field">Grandes Portées & Logistique</span>
+            <h3 class="chantier-heading">Chantier 2 : Hangars & Charpente Métallique</h3>
+            <p class="chantier-text">
+              Construction complète d'une halle logistique industrielle : portiques acier profilés IPE/HEA, pannes galvanisées, toiture bac acier avec revêtement anti-corrosion adapté au milieu marin.
+            </p>
+            <div class="chantier-thumbs-row" id="thumbsChantier2"></div>
+            <div class="chantier-action">
+              <button class="btn btn-outline-dark btn-sm filter-trigger-btn" data-filter="chantier2">
+                <span>Voir les 6 photos du Chantier 2</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chantier 3 -->
+        <article class="chantier-card reveal" data-chantier="chantier3" style="animation-delay: 0.2s;">
+          <div class="chantier-cover">
+            <img src="images/chantier3-1.jpg" alt="Chantier 3 : Chaudronnerie lourde et cuves de stockage" class="chantier-img">
+            <span class="chantier-photo-badge">9 Photos réelles</span>
+            <span class="chantier-code">CH-03</span>
+          </div>
+          <div class="chantier-body">
+            <span class="chantier-field">Chaudronnerie & Tuyauterie</span>
+            <h3 class="chantier-heading">Chantier 3 : Cuves, Silos & Chaudronnerie</h3>
+            <p class="chantier-text">
+              Façonnage en atelier et pose : roulage de viroles acier 12mm, assemblage de cuves cylindriques étanches 120 m³, trémies pyramidales et tuyauteries avec soudures homologuées TIG.
+            </p>
+            <div class="chantier-thumbs-row" id="thumbsChantier3"></div>
+            <div class="chantier-action">
+              <button class="btn btn-outline-dark btn-sm filter-trigger-btn" data-filter="chantier3">
+                <span>Voir les 9 photos du Chantier 3</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chantier 4 -->
+        <article class="chantier-card reveal" data-chantier="chantier4" style="animation-delay: 0.3s;">
+          <div class="chantier-cover">
+            <img src="images/chantier4-1.jpg" alt="Chantier 4 : BTP génie civil et massifs béton" class="chantier-img">
+            <span class="chantier-photo-badge">4 Photos réelles</span>
+            <span class="chantier-code">CH-04</span>
+          </div>
+          <div class="chantier-body">
+            <span class="chantier-field">Génie Civil & Fondations Spéciales</span>
+            <h3 class="chantier-heading">Chantier 4 : Ouvrages BTP & Massifs Béton</h3>
+            <p class="chantier-text">
+              Gros œuvre industriel d'accueil des structures métalliques : coulage de radiers béton armé, massifs d'ancrage filetés haute limite élastique, dallages quartz et maçonneries techniques.
+            </p>
+            <div class="chantier-thumbs-row" id="thumbsChantier4"></div>
+            <div class="chantier-action">
+              <button class="btn btn-outline-dark btn-sm filter-trigger-btn" data-filter="chantier4">
+                <span>Voir les 4 photos du Chantier 4</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chantier 5 -->
+        <article class="chantier-card reveal" data-chantier="chantier5" style="animation-delay: 0.4s;">
+          <div class="chantier-cover">
+            <img src="images/chantier5-1.jpg" alt="Chantier 5 : Montage de charpente métallique et levage à la grue mobile" class="chantier-img">
+            <span class="chantier-photo-badge">10 Photos réelles</span>
+            <span class="chantier-code">CH-05</span>
+          </div>
+          <div class="chantier-body">
+            <span class="chantier-field">Montage & Levage Haute Précision</span>
+            <h3 class="chantier-heading">Chantier 5 : Charpente & Levage à la Grue</h3>
+            <p class="chantier-text">
+              Montage complet d'une ossature métallique industrielle : pose et calage des poteaux sur massifs béton, manutention coordonnée à la grue mobile télescopique et boulonnage haute résistance.
+            </p>
+            <div class="chantier-thumbs-row" id="thumbsChantier5"></div>
+            <div class="chantier-action">
+              <button class="btn btn-outline-dark btn-sm filter-trigger-btn" data-filter="chantier5">
+                <span>Voir les 10 photos du Chantier 5</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- 6. CARROUSEL DÉFILÉ & GALERIE DES PROJETS DÉTAILLÉE               -->
+  <!-- ================================================================= -->
+  <section class="section projets-section" id="projets">
+    <div class="container">
+      
+      <div class="section-header reveal">
+        <span class="section-tag">Galerie Technique</span>
+        <h2 class="section-title">Défilé & Catalogue des Réalisations</h2>
+        <p class="section-lead">
+          Parcourez nos prises de vue in situ. Chaque image documente une opération précise : levage, chaudronnerie, soudure et contrôle qualité.
+        </p>
+      </div>
+
+      <!-- CARROUSEL HORIZONTAL FLUIDE (SÉLECTION CURATÉE DE PHOTOS) -->
+      <div class="slider-box reveal">
+        <div class="slider-top-bar">
+          <div class="slider-status-wrap">
+            <span class="slider-live-dot"></span>
+            <span class="slider-status-text">Défilé continu des ouvrages</span>
+            <span class="slider-index-counter" id="sliderCounter">Photo 1 / 16</span>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-arrow prev" id="sliderPrev" aria-label="Photo précédente">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <button class="slider-arrow next" id="sliderNext" aria-label="Photo suivante">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="slider-window" id="sliderViewport" tabindex="0" aria-label="Carrousel des réalisations ACM BTP">
+          <div class="slider-row" id="sliderTrack">
+            <!-- Rempli par main.js -->
+          </div>
+        </div>
+
+        <div class="slider-dots" id="sliderIndicators"></div>
+      </div>
+
+      <!-- FILTRAGE ÉQUILIBRÉ PAR CHANTIER (BOUTONS ALIGNÉS SUR UNE LIGNE SUR DESKTOP) -->
+      <div class="filter-section reveal">
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">Tous les Chantiers</button>
+          <button class="filter-tab" data-filter="chantier1">Chantier 1 &bull; Montage</button>
+          <button class="filter-tab" data-filter="chantier2">Chantier 2 &bull; Hangars</button>
+          <button class="filter-tab" data-filter="chantier3">Chantier 3 &bull; Cuves</button>
+          <button class="filter-tab" data-filter="chantier4">Chantier 4 &bull; Génie Civil</button>
+          <button class="filter-tab" data-filter="chantier5">Chantier 5 &bull; Levage Grue</button>
+        </div>
+      </div>
+
+      <!-- GRILLE DES RÉALISATIONS AVEC TITRES TECHNIQUES PROPRES -->
+      <div class="projets-grid" id="realisationsGrid">
+        <!-- Rempli dynamiquement par main.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- 7. MODALE LIGHTBOX : DÉTAILS TECHNIQUES & THUMBNAILS              -->
+  <!-- ================================================================= -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxOverlay"></div>
+    <div class="lightbox-panel">
+      <button class="lightbox-btn-close" id="lightboxClose" aria-label="Fermer la vue détaillée">&times;</button>
+      
+      <div class="lightbox-grid">
+        <div class="lightbox-media-side">
+          <img src="" alt="" id="lightboxImg" class="lightbox-media-img">
+          <!-- Bandeau de navigation instantanée entre les photos du même chantier -->
+          <div class="lightbox-thumbs-strip" id="lightboxThumbsBar"></div>
+        </div>
+        
+        <div class="lightbox-info-side">
+          <span class="lightbox-chip" id="lightboxCategory">Catégorie</span>
+          <h3 class="lightbox-title" id="lightboxTitle">Titre technique de l'ouvrage</h3>
+          <p class="lightbox-location" id="lightboxLocation">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span id="lightboxLocationText">Abidjan, Côte d'Ivoire</span>
+          </p>
+          <p class="lightbox-desc" id="lightboxDesc">Description détaillée des opérations techniques réalisées sur ce chantier.</p>
+
+          <div class="lightbox-spec-box">
+            <div class="spec-row">
+              <span class="spec-name">Normes appliquées :</span>
+              <span class="spec-val">Eurocodes 3 & Règles CM66</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Aciers certifiés :</span>
+              <span class="spec-val">S235JR / S275JR / S355</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Contrôle qualité :</span>
+              <span class="spec-val">Soudure qualifiée & CND ressuage</span>
+            </div>
+          </div>
+          
+          <div class="lightbox-actions">
+            <button class="btn btn-primary btn-full" id="lightboxPrefillBtn">
+              <span>Demander un devis pour cet ouvrage</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <a href="https://wa.me/2250504692287" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-full" id="lightboxWhatsappBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.199.534 1.286.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.087-.179.182-.077.357.101.174.45 1.057 1.34 1.848.402.357.74.468.914.555.174.087.275.073.376-.044.101-.116.433-.506.549-.68.116-.174.232-.145.39-.087s1.011.477 1.184.564.289.13.332.203c.044.072.044.419-.1.824z"/>
+              </svg>
+              <span>Échanger sur WhatsApp avec un ingénieur</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================= -->
+  <!-- 8. SECTION EXPERTISES : HAUT CONTRASTE & ALIGNEMENT PARFAIT       -->
+  <!-- ================================================================= -->
+  <section class="section expertises-section" id="expertises">
+    <div class="container">
+      
+      <div class="section-header reveal">
+        <span class="section-tag">Compétences Techniques</span>
+        <h2 class="section-title">Nos 4 Pôles d'Ingénierie</h2>
+        <p class="section-lead">
+          De l'étude statique au montage final, nous assurons l'intégralité de la chaîne de valeur sans sous-traitance opaque.
+        </p>
+      </div>
+
+      <div class="expertises-grid">
+        
+        <!-- Pôle 1 -->
+        <article class="expertise-card reveal">
+          <div class="expertise-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M3 21h18M5 21V9l7-6 7 6v12M9 21v-6h6v6"/>
+              <path d="M9 9l6 6M15 9l-6 6"/>
+            </svg>
+          </div>
+          <span class="expertise-badge">Pôle Majeur</span>
+          <h3 class="expertise-title">Charpente Métallique & Bois</h3>
+          <p class="expertise-desc">
+            Calculs de descente de charges, usinage en atelier et montage de hangars industriels, entrepôts logistiques, préaux et auvents grande portée.
+          </p>
+          <ul class="expertise-specs">
+            <li>Profilés normalisés IPE, HEA, HEM, UPN</li>
+            <li>Fermes en treillis & poutres de grande portée</li>
+            <li>Couverture bac acier galvanisé prélaqué</li>
+            <li>Charpentes mixtes bois lamellé & métal</li>
+          </ul>
+          <div class="expertise-action">
+            <a href="#contact" class="btn btn-outline-primary btn-sm btn-full prefill-btn" data-expertise="Charpente Métallique & Bois">
+              Devis Charpente &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Pôle 2 -->
+        <article class="expertise-card reveal" style="animation-delay: 0.1s;">
+          <div class="expertise-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <ellipse cx="12" cy="5" rx="8" ry="3"/>
+              <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+              <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
+            </svg>
+          </div>
+          <span class="expertise-badge">Fabrication Atelier</span>
+          <h3 class="expertise-title">Chaudronnerie Industrielle</h3>
+          <p class="expertise-desc">
+            Débitage, roulage et pliage de tôles de forte épaisseur. Fabrication de cuves verticales/horizontales, silos, trémies et réservoirs hydrocarbures.
+          </p>
+          <ul class="expertise-specs">
+            <li>Cuves de stockage étanches jusqu'à 250 m³</li>
+            <li>Trémies pyramidales et cônes de dosage</li>
+            <li>Tuyauteries sous pression & collecteurs PN16</li>
+            <li>Épreuves hydrauliques & contrôles de soudures</li>
+          </ul>
+          <div class="expertise-action">
+            <a href="#contact" class="btn btn-outline-primary btn-sm btn-full prefill-btn" data-expertise="Chaudronnerie Industrielle">
+              Devis Chaudronnerie &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Pôle 3 -->
+        <article class="expertise-card reveal" style="animation-delay: 0.2s;">
+          <div class="expertise-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <span class="expertise-badge">Haute Résistance</span>
+          <h3 class="expertise-title">Soudure & Constructions Métalliques</h3>
+          <p class="expertise-desc">
+            Procédés de soudage qualifiés TIG, MIG-MAG et MMA. Assemblage de mezzanines de bureaux, passerelles piétonnes d'usine, garde-corps et escaliers industriels.
+          </p>
+          <ul class="expertise-specs">
+            <li>Soudures contrôlées (ressuage & magnétoscopie)</li>
+            <li>Mezzanines industrielles à forte charge</li>
+            <li>Passerelles sécurisées avec platelages caillebotis</li>
+            <li>Supports d'équipements lourds & ponts roulants</li>
+          </ul>
+          <div class="expertise-action">
+            <a href="#contact" class="btn btn-outline-primary btn-sm btn-full prefill-btn" data-expertise="Soudure & Constructions Métalliques">
+              Devis Soudure &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Pôle 4 -->
+        <article class="expertise-card reveal" style="animation-delay: 0.3s;">
+          <div class="expertise-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+              <path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/>
+            </svg>
+          </div>
+          <span class="expertise-badge">Tous Corps d'État</span>
+          <h3 class="expertise-title">Bâtiment & Génie Civil</h3>
+          <p class="expertise-desc">
+            Prise en charge intégrale des fondations recevant les ossatures métalliques : études géotechniques, radiers, longrines, plots d'ancrage et dallages industriels.
+          </p>
+          <ul class="expertise-specs">
+            <li>Massifs béton avec tiges d'ancrage réglables</li>
+            <li>Dallages quartz anti-poussière pour chariots élévateurs</li>
+            <li>Gros œuvre bâtiment tertiaire & extensions</li>
+            <li>Caniveaux techniques & regards de visite</li>
+          </ul>
+          <div class="expertise-action">
+            <a href="#contact" class="btn btn-outline-primary btn-sm btn-full prefill-btn" data-expertise="Bâtiment & Génie Civil">
+              Devis Génie Civil &rarr;
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- 9. SECTION ATELIER & ÉQUIPE À N'DOTRÉ                             -->
+  <!-- ================================================================= -->
+  <section class="section atelier-section" id="atelier">
+    <div class="container">
+      <div class="atelier-layout">
+        
+        <div class="atelier-content reveal">
+          <span class="section-tag">Atelier & Savoir-Faire</span>
+          <h2 class="section-title">L'Atelier de N'dotré & Nos Équipes Terrain</h2>
+          <p class="section-lead">
+            La robustesse d'un ouvrage métallique commence par la qualité de son usinage en atelier et la discipline de ses monteurs.
+          </p>
+          <p class="atelier-text">
+            Implanté à Abidjan (N'dotré, Rue Douk Saga), l'atelier d'ACM BTP réunit compagnons chaudronniers, soudeurs certifiés et monteurs de charpente. Tous nos intervenants appliquent strictement les règles d'hygiène et de sécurité au travail (port des EPI complets, harnais de sécurité pour travaux en hauteur, vérification périodique des élingues et gaz industriels).
+          </p>
+
+          <div class="atelier-keypoints">
+            <div class="keypoint">
+              <div class="keypoint-num">01</div>
+              <div class="keypoint-info">
+                <strong>Préfabrication de haute précision</strong>
+                <span>Débitage, perçage et gabarits d'assemblage en atelier pour limiter les ajustements sur chantier.</span>
+              </div>
+            </div>
+            <div class="keypoint">
+              <div class="keypoint-num">02</div>
+              <div class="keypoint-info">
+                <strong>Protection anticorrosion tropicalisée</strong>
+                <span>Grenaillage, primaires antirouille époxy et finitions polyuréthane résistantes au climat ivoirien.</span>
+              </div>
+            </div>
+            <div class="keypoint">
+              <div class="keypoint-num">03</div>
+              <div class="keypoint-info">
+                <strong>Encadrement technique direct</strong>
+                <span>Suivi hebdomadaire de chantier, PV de réception et dialogue permanent avec le client.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="atelier-gallery reveal" style="animation-delay: 0.2s;">
+          <div class="atelier-main-photo">
+            <img src="images/equipe-1.jpg" alt="Équipe technique ACM BTP sur le terrain" class="atelier-img">
+            <div class="atelier-photo-legend">
+              <strong>Intervention Chantier</strong> &bull; Équipe ACM BTP en cours de montage sous EPI stricts
+            </div>
+          </div>
+          <div class="atelier-mosaic">
+            <div class="mosaic-item">
+              <img src="images/equipe-2.jpg" alt="Atelier de fabrication ACM BTP N'dotré" class="mosaic-img">
+            </div>
+            <div class="mosaic-item">
+              <img src="images/equipe-3.jpg" alt="Compagnons soudeurs en action" class="mosaic-img">
+            </div>
+            <div class="mosaic-item">
+              <img src="images/equipe-4.jpg" alt="Assemblage de chaudronnerie" class="mosaic-img">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- 10. BANNIÈRE CTA TECHNIQUE                                        -->
+  <!-- ================================================================= -->
+  <section class="cta-banner">
+    <div class="container cta-container reveal">
+      <div class="cta-left">
+        <span class="cta-tag">Étude & Réactivité 24h–48h</span>
+        <h2 class="cta-heading">Un projet de charpente, cuve ou génie civil à concrétiser ?</h2>
+        <p class="cta-sub">
+          Transmettez vos plans ou sollicitez une visite sur site par notre bureau technique pour obtenir un devis chiffré et transparent.
+        </p>
+      </div>
+      <div class="cta-right">
+        <a href="tel:+2250504692287" class="btn btn-light btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+225 05 04 69 22 87</span>
+        </a>
+        <a href="https://wa.me/2250504692287?text=Bonjour%20ACM%20BTP,%20je%20souhaite%20une%20%C3%A9tude%20et%20un%20devis%20technique%20pour%20un%20projet." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.199.534 1.286.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.087-.179.182-.077.357.101.174.45 1.057 1.34 1.848.402.357.74.468.914.555.174.087.275.073.376-.044.101-.116.433-.506.549-.68.116-.174.232-.145.39-.087s1.011.477 1.184.564.289.13.332.203c.044.072.044.419-.1.824z"/>
+          </svg>
+          <span>Échanger sur WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- 11. SECTION CONTACT & DEVIS : ALIGNEMENT & FORMULAIRE PRO         -->
+  <!-- ================================================================= -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      
+      <div class="section-header reveal">
+        <span class="section-tag">Consultation Technique</span>
+        <h2 class="section-title">Contacter la Direction Technique</h2>
+        <p class="section-lead">
+          Précisez les caractéristiques de votre projet (dimensions, charges, localisation) pour recevoir un chiffrage circonstancié.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Formulaire de Devis -->
+        <div class="contact-form-panel reveal">
+          <div class="form-panel-header">
+            <h3 class="form-heading">Formulaire d'Étude & Chiffrage</h3>
+            <p class="form-subheading">Prise en charge sous 24h ouvrées par un ingénieur d'affaires.</p>
+          </div>
+
+          <form id="contactForm" class="tech-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nom" class="form-label">Nom complet / Raison Sociale <span class="req">*</span></label>
+                <input type="text" id="nom" name="nom" class="form-input" placeholder="Ex: M. Kouamé / Entreprise SARL" required>
+                <span class="form-err-msg" id="nomError">Indiquez votre nom ou entreprise.</span>
+              </div>
+              <div class="form-group">
+                <label for="telephone" class="form-label">Téléphone / WhatsApp <span class="req">*</span></label>
+                <input type="tel" id="telephone" name="telephone" class="form-input" placeholder="Ex: +225 07 00 00 00 00" required>
+                <span class="form-err-msg" id="telephoneError">Renseignez un numéro de contact.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email" class="form-label">Adresse Courriel <span class="req">*</span></label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="Ex: contact@societe.ci" required>
+                <span class="form-err-msg" id="emailError">Indiquez un courriel valide.</span>
+              </div>
+              <div class="form-group">
+                <label for="expertiseSelect" class="form-label">Domaine technique concerné <span class="req">*</span></label>
+                <select id="expertiseSelect" name="expertise" class="form-select" required>
+                  <option value="">-- Sélectionnez votre besoin --</option>
+                  <option value="Chantier 1 : Travaux sur Chantier & Montage">Chantier 1 : Travaux sur Chantier & Montage</option>
+                  <option value="Chantier 2 : Charpente Métallique Hangar">Chantier 2 : Charpente Métallique Hangar</option>
+                  <option value="Chantier 3 : Chaudronnerie & Cuves Industrielles">Chantier 3 : Chaudronnerie & Cuves Industrielles</option>
+                  <option value="Chantier 4 : Bâtiment & Génie Civil">Chantier 4 : Bâtiment & Génie Civil</option>
+                  <option value="Chantier 5 : Montage & Levage à la Grue">Chantier 5 : Montage & Levage à la Grue</option>
+                  <option value="Charpente Métallique & Bois">Charpente Métallique & Bois (hangars, toitures)</option>
+                  <option value="Chaudronnerie Industrielle">Chaudronnerie Industrielle (cuves, tuyauterie)</option>
+                  <option value="Soudure & Constructions Métalliques">Soudure & Constructions Métalliques (passerelles, mezzanines)</option>
+                  <option value="Autre demande spécifique">Autre demande spécifique</option>
+                </select>
+                <span class="form-err-msg" id="expertiseError">Sélectionnez un domaine.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="localisation" class="form-label">Localisation du projet (Ville, Zone Industrielle)</label>
+              <input type="text" id="localisation" name="localisation" class="form-input" placeholder="Ex: Abidjan - Vridi, Yopougon, San Pedro, Bouaké...">
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Spécifications techniques, dimensions, cahier des charges <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="4" class="form-textarea" placeholder="Indiquez les dimensions (portée, hauteur sous ferme), volume de cuve en m³, type de sol ou délais souhaités..." required></textarea>
+              <span class="form-err-msg" id="messageError">Veuillez décrire votre projet.</span>
+            </div>
+
+            <div class="form-submit-group">
+              <button type="button" class="btn btn-whatsapp btn-full" id="btnSendWhatsapp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.199.534 1.286.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.087-.179.182-.077.357.101.174.45 1.057 1.34 1.848.402.357.74.468.914.555.174.087.275.073.376-.044.101-.116.433-.506.549-.68.116-.174.232-.145.39-.087s1.011.477 1.184.564.289.13.332.203c.044.072.044.419-.1.824z"/>
+                </svg>
+                <span>Transmettre instantanément sur WhatsApp (+225 05 04 69 22 87)</span>
+              </button>
+
+              <button type="submit" class="btn btn-primary btn-full" id="btnSubmitMail">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <span>Envoyer par e-mail à acmbtp0@gmail.com</span>
+              </button>
+            </div>
+            
+            <div class="form-feedback" id="formFeedback" role="alert"></div>
+          </form>
+        </div>
+
+        <!-- Coordonnées & Plan d'accès bien aéré -->
+        <div class="contact-sidebar reveal" style="animation-delay: 0.2s;">
+          <div class="sidebar-box">
+            <h3 class="sidebar-title">Coordonnées Officielles</h3>
+            
+            <div class="sidebar-item">
+              <div class="item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div class="item-details">
+                <strong>Atelier de fabrication & Siège :</strong>
+                <p>N'dotré, Rue Douk Saga<br>Abidjan, Côte d'Ivoire</p>
+              </div>
+            </div>
+
+            <div class="sidebar-item">
+              <div class="item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div class="item-details">
+                <strong>Ligne directe / WhatsApp :</strong>
+                <p><a href="tel:+2250504692287" class="hover-accent">+225 05 04 69 22 87</a></p>
+              </div>
+            </div>
+
+            <div class="sidebar-item">
+              <div class="item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div class="item-details">
+                <strong>Courrier Électronique :</strong>
+                <p><a href="mailto:acmbtp0@gmail.com" class="hover-accent">acmbtp0@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="sidebar-item">
+              <div class="item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div class="item-details">
+                <strong>Disponibilité technique :</strong>
+                <p>Lundi au Vendredi : 08h00 – 18h00<br>Samedi : 08h00 – 14h00<br>Astreinte chantiers le week-end</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte Situation -->
+          <div class="map-container-box">
+            <div class="map-label">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Atelier & Bureaux : N'dotré, Abidjan</span>
+            </div>
+            <div class="map-frame">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15886.721469502758!2d-4.0450!3d5.4410!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc19323ea54e661%3A0xbcf4c05273cb6902!2sN&#39;Dotre%2C%20Abidjan%2C%20C%C3%B4te%20d&#39;Ivoire!5e0!3m2!1sfr!2sci!4v1700000000000!5m2!1sfr!2sci" 
+                width="100%" 
+                height="320" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade" 
+                title="Localisation ACM BTP N'dotré">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- 12. PIED DE PAGE TECHNIQUE (FOOTER)                               -->
+  <!-- ================================================================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      
+      <div class="footer-col brand-col">
+        <a href="#hero" class="footer-brand">
+          <img src="images/logo.jpg" alt="Logo ACM BTP" class="footer-logo-img">
+          <span class="footer-brand-title">ACM BTP</span>
+        </a>
+        <p class="footer-about">
+          <strong>Afrique Construction Métallique & BTP</strong>. Référence ivoirienne en charpente métallique et bois, chaudronnerie industrielle, tuyauterie haute pression et ouvrages de génie civil.
+        </p>
+        <div class="footer-social-links">
+          <a href="https://wa.me/2250504692287" target="_blank" rel="noopener noreferrer" class="footer-icon-link" aria-label="WhatsApp direct">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.199.534 1.286.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.087-.179.182-.077.357.101.174.45 1.057 1.34 1.848.402.357.74.468.914.555.174.087.275.073.376-.044.101-.116.433-.506.549-.68.116-.174.232-.145.39-.087s1.011.477 1.184.564.289.13.332.203c.044.072.044.419-.1.824z"/>
+            </svg>
+          </a>
+          <a href="mailto:acmbtp0@gmail.com" class="footer-icon-link" aria-label="E-mail">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </a>
+          <a href="tel:+2250504692287" class="footer-icon-link" aria-label="Téléphone">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Chantiers Documentés</h4>
+        <ul class="footer-nav">
+          <li><a href="#chantiers">Chantier 1 (Montage sur site)</a></li>
+          <li><a href="#chantiers">Chantier 2 (Hangars Métalliques)</a></li>
+          <li><a href="#chantiers">Chantier 3 (Chaudronnerie & Cuves)</a></li>
+          <li><a href="#chantiers">Chantier 4 (BTP & Génie Civil)</a></li>
+          <li><a href="#atelier">Atelier & Équipes à N'dotré</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Métiers & Savoir-Faire</h4>
+        <ul class="footer-nav">
+          <li><a href="#expertises">Charpente Métallique & Bois</a></li>
+          <li><a href="#expertises">Chaudronnerie Industrielle</a></li>
+          <li><a href="#expertises">Soudure TIG / MIG certifiée</a></li>
+          <li><a href="#expertises">Génie Civil & Massifs d'ancrage</a></li>
+          <li><a href="#expertises">Cuves, Silos & Manifolds</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Contact Rapide</h4>
+        <p class="footer-contact-txt"><strong>Siège :</strong> N'dotré, Rue Douk Saga, Abidjan</p>
+        <p class="footer-contact-txt"><strong>Tél / WhatsApp :</strong> <a href="tel:+2250504692287">+225 05 04 69 22 87</a></p>
+        <p class="footer-contact-txt"><strong>E-mail :</strong> <a href="mailto:acmbtp0@gmail.com">acmbtp0@gmail.com</a></p>
+        <p class="footer-contact-txt"><strong>Permanence :</strong> Lun–Ven 08h–18h | Sam 08h–14h</p>
+      </div>
+
+    </div>
+
+    <div class="footer-sub-bottom">
+      <div class="container footer-sub-container">
+        <p>&copy; 2026 ACM BTP - Afrique Construction Métallique & BTP. Tous droits réservés.</p>
+        <p>Bureau d'ingénierie & Atelier &bull; N'dotré, Abidjan, Côte d'Ivoire</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================================= -->
+  <!-- 13. BOUTON FLOTTANT WHATSAPP TECHNIQUE                            -->
+  <!-- ================================================================= -->
+  <a href="https://wa.me/2250504692287?text=Bonjour%20ACM%20BTP,%20je%20souhaite%20des%20informations%20sur%20vos%20chantiers%20et%20r%C3%A9alisations." 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     class="floating-whatsapp" 
+     id="floatingWhatsapp"
+     aria-label="Contacter la direction technique sur WhatsApp">
+    <span class="whatsapp-tooltip">Échanger directement avec un ingénieur</span>
+    <span class="whatsapp-pulse"></span>
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.199.534 1.286.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.087-.179.182-.077.357.101.174.45 1.057 1.34 1.848.402.357.74.468.914.555.174.087.275.073.376-.044.101-.116.433-.506.549-.68.116-.174.232-.145.39-.087s1.011.477 1.184.564.289.13.332.203c.044.072.044.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <!-- Script Principal -->
+  <script src="js/main.js"></script>
+</body>
+</html>
